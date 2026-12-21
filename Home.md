@@ -46,3 +46,6 @@ Want to contribute to act? Awesome! Check out the [contributing guidelines](CONT
 - Run unit tests with `make test` (requires Docker)
 - Run fast tests without Docker with `make test-fast`
 - Build and install: `make install`
+
+
+
